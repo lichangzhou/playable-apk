@@ -7,7 +7,7 @@
 
 ## 当前版本
 
-**v77 · 1.1.66 · versionCode 102**（2026-11-23 发布）
+**v103 · 1.1.67 · versionCode 103**（2026-11-30 发布）
 
 最新版本清单见 [`version.json`](version.json)，其中 `apk` 字段是直链。
 历史版本见 [Releases](https://github.com/lichangzhou/playable-apk/releases)。
@@ -30,7 +30,7 @@ Playable 是面向 Android（手机 / 平板 / TV）的一体化媒体播放器�
 覆盖视频、直播、音乐与付费功能。以下是截至 v77 已落地的全部功能与进展。
 
 ### 🎬 视频播放（自研内核）
-- **自研原生内核**（libplaynative.so，覆盖 arm64 / armv7a / x86 / x86_64 四 ABI），已彻底移除 Media3 / ExoPlayer 依赖。
+- **自研原生内核**（libplaynative.so，完整集成 **arm64-v8a + armeabi-v7a 双 ABI**，32 位 / 64 位电视均可安装运行），已彻底移除 Media3 / ExoPlayer 依赖。
 - **进度条体验**：点选进度条钉位不回跳、拖动停在目标位置、seek 后音画字幕同步，修复拖动导致的永久偏移。
 - **音画同步**：seek 后延迟视频起锚、等音频实播就绪再出帧，消除音频 FIFO 填充期被固化的偏移。
 - **起播音频**：go-gate 门控（音频等视频 primed 再出声）消除起始约 0.3s 偏差；pre-roll 缓冲消除起播 underrun 卡顿。
@@ -75,10 +75,18 @@ Playable 是面向 Android（手机 / 平板 / TV）的一体化媒体播放器�
 ### 📤 投屏
 - DLNA / 投屏模块（CastProxy / DlnaCastController / CastSheet），支持投送到大屏并遥控。
 
+## 🔒 源码加固
+
+正式版 APK 启用 **R8 代码混淆 + 资源收缩**（`isMinifyEnabled` / `isShrinkResources`），
+配合 **Dart 层 `--obfuscate` 混淆**与 `split-debug-info` 符号分离，防止 APK 被反编译后
+轻易读取业务逻辑、破解付费闸门、篡改服务器地址。混淆规则保留 Flutter 引擎、
+MethodChannel、JNI 入口，确保运行时不受影响。
+
 ## 版本进展
 
 | 版本 | versionCode | versionName | 要点 |
 |---|---|---|---|
+| v103 | 103 | 1.1.67 | TV UI 母版改造 + 历史 BUG 修复 + 源码加固（R8/Dart 混淆）+ arm32/64 双核心 |
 | v77 | 102 | 1.1.66 | 云同步权益落地（云同步开关 + SyncManager 接线 + 服务端推送修复） |
 | v76 | 101 | 1.1.65 | 进度条 seek 钉位 / 音画同步修复，横屏分栏布局 |
 | v48 | 92 | 1.1.56 | 授权功能闸门双重拦截（8 项付费功能） |
