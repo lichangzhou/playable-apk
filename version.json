@@ -2,5 +2,5 @@
   "versionCode": 104,
   "versionName": "1.1.68",
   "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v104/Playable-v104-20261201.apk",
-  "notes": "修复 4K REMUX 片源字幕字号偏小：新增 PlayResY 归一化补偿，4K 轨道字号恢复至与 1080p 一致的可读尺寸，1080p 片源不受影响\nAPP 正式更名为 Playable，去掉 flutter 后缀\n内核：字幕字号归一化版（md5 93e1a644c5cb27463d66a92681124775），含 seek 超时兜底、pn_player_stop SIGSEGV 修复、seekfreeze 续播冻屏修复\n版本号 1.1.68 (versionCode 104)，release 签名"
+  "notes": "v104 源码加固版：R8 收紧（仅保留 MainActivity/NativePlayer 必要入口，其余自有 Kotlin 全部混淆）+ Dart --obfuscate 符号混淆（--split-debug-info 剥离 DWARF 调试信息）+ 双 ABI 引擎与内核完整（arm64/armv7 BuildId 与台账一致）。修复上一版 32 位引擎缺失问题，41.1MB。"
 }
