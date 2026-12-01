@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "1.1.67",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v103/Playable-v103-20261130.apk",
-  "notes": "Playable v1.1.67 (versionCode 103)\n\n【TV UI 母版改造】\n· 方块条新增末尾「全部媒体库」正方，P 正方 + 5 横版封面 + 全部媒体库布局对齐母版\n· 顶栏右上改为切换服务器按钮，root_screen 传递 serverName\n· 仪表盘重构为最近观看 3+2+更多+四项统计\n· 焦点特效参数对齐母版（方块 scale 1.09 + 白 2px 描边 + 阴影，续播卡 scale 1.06）\n· 续播卡「孝字」与图片兜底修复，进入媒体库按钮方向键可达性根治\n\n【历史 BUG 修复】\n· #128 演职员头像空名 RangeError + servers.json 非原子写入改原子写\n· #122 TV 焦点管理 5 缺陷（页签遍历/OK 接管/Tap 失效/设置行激活/播放诊断）\n· #126 直播 EPG 修复\n· #134 局域网直连开关落库修复\n· 数据/安全层：license/OTA/原子写入；TV 焦点系统；播放核心 bug\n\n【付费与功能】\n· 画中画（PiP）移回收费功能，入口过付费闸门\n· 所有付费闸门（dv/audioPassthrough/pgs/danmaku/pictureInPicture）统一 10 次试用\n· LIVE/Music 自动发现挂载媒体服务器的电视直播与音乐库\n\n【源码加固】\n· R8 代码混淆 + 资源收缩，防止 APK 反编译读取业务逻辑与破解付费闸门\n· Dart 层 --obfuscate 混淆，split-debug-info 分离符号\n· 保留 Flutter 引擎、MethodChannel、JNI 入口的混淆规则\n\n【ABI 双核心】\n· 完整集成 arm64-v8a + armeabi-v7a 双 ABI，32 位/64 位电视均可安装运行\n· 双 ABI 均包含 Flutter 引擎库 + Dart 库 + 内核库，清除多余 x86_64"
+  "versionCode": 104,
+  "versionName": "1.1.68",
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v104/Playable-v104-20261201.apk",
+  "notes": "修复 4K REMUX 片源字幕字号偏小：新增 PlayResY 归一化补偿，4K 轨道字号恢复至与 1080p 一致的可读尺寸，1080p 片源不受影响\nAPP 正式更名为 Playable，去掉 flutter 后缀\n内核：字幕字号归一化版（md5 93e1a644c5cb27463d66a92681124775），含 seek 超时兜底、pn_player_stop SIGSEGV 修复、seekfreeze 续播冻屏修复\n版本号 1.1.68 (versionCode 104)，release 签名"
 }
