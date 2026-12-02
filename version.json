@@ -1,6 +1,6 @@
 {
-  "versionCode": 104,
-  "versionName": "1.1.68",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v104/Playable-v104-20261201.apk",
-  "notes": "v104 源码加固版：R8 收紧（仅保留 MainActivity/NativePlayer 必要入口，其余自有 Kotlin 全部混淆）+ Dart --obfuscate 符号混淆（--split-debug-info 剥离 DWARF 调试信息）+ 双 ABI 引擎与内核完整（arm64/armv7 BuildId 与台账一致）。修复上一版 32 位引擎缺失问题，41.1MB。"
+  "versionCode": 108,
+  "versionName": "1.1.72",
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v108/Playable-v108-20261202.apk",
+  "notes": "v108 母版最终版：修复 FFI 误释放内核静态 TLS 缓冲区导致的播放闪退（Scudo misaligned pointer）；DV 兼容模式 L1-L4 转换输出 HDR10(PQ/BT.2020) 不转 SDR，P5/P7/4K HDR10 真机验证通过；arm64+armeabi-v7a 双 ABI 内核与冻结基线一致；UI 母版最终版 v23 视觉零变更。"
 }
