@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "1.1.72",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v108/Playable-v108-20261202.apk",
-  "notes": "v108 母版最终版：修复 FFI 误释放内核静态 TLS 缓冲区导致的播放闪退（Scudo misaligned pointer）；DV 兼容模式 L1-L4 转换输出 HDR10(PQ/BT.2020) 不转 SDR，P5/P7/4K HDR10 真机验证通过；arm64+armeabi-v7a 双 ABI 内核与冻结基线一致；UI 母版最终版 v23 视觉零变更。"
+  "versionCode": 109,
+  "versionName": "1.1.73",
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v109/Playable-v109-20261202.apk",
+  "notes": "v109 母版最终版：新增默认音轨/字幕语言选项（简体中文/繁体中文/粤语/英语/日语/原声或跟随视频），起播按默认语言自动选轨，旧 zh 配置自动升级为 zh-hans；修正字幕轨语言标签把繁体/英文一律误标为简体中文的问题；字幕下发改用 stream_index 与内核契约对齐。真机验证：《街头霸王》4K DV P8.1 设繁体 → stream=8（Chinese Traditional ASS）、设简体 → stream=7（Chinese Simplified ASS），面板显示区分简繁；进度条 seek 至 34:16 正常，音画同步、字幕正常，无闪退。UI 母版视觉零变更，arm64+armeabi-v7a 双 ABI 内核与冻结基线一致。"
 }
