@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "1.1.74",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v110/Playable-v110-20261203.apk",
-  "notes": "v110 (1.1.74) 更新内容\n· 修复卡顿/音画不同步：DV 误判回归修复，真机验证 enq drops 归零、reanchor 大幅下降\n· 修复内嵌字幕不显示：字幕渲染链路根因修复，真机确认字幕正常\n· 修复播放闪退：移除内核 TLS 静态缓冲区的错误释放，消除 Scudo 崩溃\n· 修复播放器 ANR：中继未捕获 115 403 异常\n· 收窄快进/倒退手势区，保留系统返回手势\n· 爆音专项真机验证闭环：audiodrain FIFO 全程未归零、丢帧为 0\n· 内核版本锁定：arm64/v7a Build ID 与台账四方对齐"
+  "versionCode": 111,
+  "versionName": "1.1.75",
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v111/Playable-v111-20261203.apk",
+  "notes": "v111 (1.1.75) 更新内容\n· 新增「质量」功能：完整移植 Emby 官方 41 档质量选项，真触发服务器转码、可实时上下调（播放中菜单切换，从冻结位置续播）\n· 默认中文字幕 + 中文音轨真正生效：内核下发语言偏好，严格/宽松/兜底四级字幕匹配\n· 修复快进/倒退手势区（收窄，保留系统返回手势）\n· 内核版本锁定：arm64/v7a Build ID 与台账四方对齐，DV 兼容模式色彩已真机闭环\n· 修复播放器 ANR、内嵌字幕显示、播放闪退、卡顿/音画不同步"
 }
