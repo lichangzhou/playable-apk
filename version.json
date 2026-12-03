@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "1.1.76",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v112/Playable-v112-20261203.apk",
-  "notes": "v112 (1.1.76) 更新内容\n· 界面与文案统一为中性表述，去除第三方产品名称\n· 服务器类型合并为「媒体服务器 / 远程媒体服务器」统一入口，连接能力不变\n· 修复质量档位「自动」在直连与转码下的文案显示\n· 其余功能与 v111 一致：41 档质量、默认中文字幕与音轨、手势区收窄、内核版本锁定"
+  "versionCode": 113,
+  "versionName": "1.1.77",
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v113/Playable-v113-20261204.apk",
+  "notes": "v113 (1.1.77) 更新内容\n· 支持杜比视界 P5 片源：设备具备杜比视界认证时走硬件授权解码，画面颜色正确\n· 无杜比视界能力的设备自动回落兼容模式，不影响其他片源与其他机型\n· 修复杜比视界片源播放速度异常（按时间戳正常播放）\n· 其余功能与 v112 一致"
 }
