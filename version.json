@@ -1,6 +1,6 @@
 {
-  "versionCode": 111,
-  "versionName": "1.1.75",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v111/Playable-v111-20261203.apk",
-  "notes": "v111 (1.1.75) 更新内容\n· 新增「质量」功能：完整 41 档质量选项，可触发服务器转码、播放中实时上下调（切换后从当前位置续播）\n· 默认中文字幕 + 中文音轨真正生效：内核下发语言偏好，严格/宽松/兜底四级字幕匹配\n· 修复快进/倒退手势区（收窄，保留系统返回手势）\n· 内核版本锁定：arm64/v7a 构建标识与发布基线一致，高动态范围兼容模式色彩已真机验证\n· 修复播放器无响应、内嵌字幕显示、播放闪退、卡顿/音画不同步"
+  "versionCode": 112,
+  "versionName": "1.1.76",
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v112/Playable-v112-20261203.apk",
+  "notes": "v112 (1.1.76) 更新内容\n· 界面与文案统一为中性表述，去除第三方产品名称\n· 服务器类型合并为「媒体服务器 / 远程媒体服务器」统一入口，连接能力不变\n· 修复质量档位「自动」在直连与转码下的文案显示\n· 其余功能与 v111 一致：41 档质量、默认中文字幕与音轨、手势区收窄、内核版本锁定"
 }
