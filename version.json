@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "1.1.77",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v113/Playable-v113-20261204.apk",
-  "notes": "v113 (1.1.77) 更新内容\n· 支持杜比视界 P5 片源：设备具备杜比视界认证时走硬件授权解码，画面颜色正确\n· 无杜比视界能力的设备自动回落兼容模式，不影响其他片源与其他机型\n· 修复杜比视界片源播放速度异常（按时间戳正常播放）\n· 其余功能与 v112 一致"
+  "versionCode": 114,
+  "versionName": "1.1.78",
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v114/Playable-v114-20261204.apk",
+  "notes": "v114 (1.1.78) 更新内容\n· 杜比视界 P5 播放：默认走兼容转换（软解+色调映射），画面颜色正确，不再泛绿\n· 设置新增「播放能力 → 杜比视界播放」，显示当前使用硬件直通还是兼容模式\n· 修复激活码校验失败（授权接口请求格式问题），失败时给出明确提示\n· 修复手机竖屏详情页封面被下方卡片遮挡\n· 修复简介过长：默认折叠 4 行，可展开/收起\n· 修复「关于」页与更新弹窗显示的版本号不一致\n· 修复更新弹窗按钮文字换行错位\n· 其余功能与 v113 一致"
 }
