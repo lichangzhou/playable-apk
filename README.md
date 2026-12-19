@@ -13,6 +13,7 @@
 
 > 🟢 公测招募中：EvoLink / Docker-Link 开放 7 天专业版试用码，欢迎试用并帮忙找 BUG。
 > 见 [Playable 项目主页](https://github.com/lichangzhou/Playable) 或测试 QQ 群 1127739303。
+> 官网与英文站：[中文站](https://www.7359577.xyz/) · [English site](https://en.7359577.xyz:8444)
 历史版本见 [Releases](https://github.com/lichangzhou/playable-apk/releases)。
 三源同步分发：GitHub + Gitee + jsDelivr（CDN），任一源都能拿到最新版本。
 
