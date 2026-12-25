@@ -1,6 +1,6 @@
 {
-  "versionCode": 215,
+  "versionCode": 226,
   "versionName": "4.0.0",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v215/Playable-v215-20261224.apk",
-  "notes": "v215（4.0.0）正式更新\n· 安全加固：授权改为服务端 RSA-2048 签名票据 + 强制 HTTPS 授权接口，本地离线验签\n· 内核加固 v2：导出符号大幅收敛、反调试/反注入与运行期复检、移除调试符号\n· 修复 Live 全频道无法播放（直播 TS 预热，手机/平板/电视均正常出画）\n· 修复横屏常驻迷你播放器与 Live 进页非全屏；Live/Music 导航文案归位\n· 修复 OTA 安装引导、页面按键、设置分类、搜索与详情页等问题"
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v226/Playable-v226-20261225.apk",
+  "notes": "v226（4.0.0）正式更新\n· TV 遥控器重点整改：Live 页焦点框可见、首键直达、OK 全屏播放；文件中心补全 TV 焦点作用域与 OK 直达\n· TV 全页面遥控器逐页实测通过（首页/搜索/电影/剧集/合集/收藏/文件/Live/Music/服务器/历史/设置/详情/播放面板）\n· 修复来源 Hub 单源切换不切当前服务器、只读设置行假 ›；NFS 按用户决定彻底移除\n· 含 IPTV 秒级换台、数字键直达频道号、MENU 频道表、LivePrimeRelay v2 与内核加固 v2\n· 服务端 RSA-2048 签名票据授权 + 强制 HTTPS 授权接口"
 }
