@@ -1,6 +1,6 @@
 {
-  "versionCode": 249,
+  "versionCode": 251,
   "versionName": "4.0.0",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v249/Playable-v249-20261225.apk",
-  "notes": "TV Live 遥控器与播放中换台根治：Live 页改显式行状态机 + 分发器持焦，彻底消除 CCTV1/CCTV2 弹跳；换台先断旧中继再停内核，根治 ANR 强杀；连按排队不丢键、预暖秒级换台。"
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v251/Playable-v251-20261225.apk",
+  "notes": "换台无黑屏：去 Flutter 黑遮罩、先备新中继再停旧流、大号频道号 OSD 覆盖内核重建窗口；TiviMate 式遥控器：OK 与 ◀▶ 弹出频道分类面板（◀▶ 分类、▲▼ 选台、OK 播放、BACK 返回），Live 设置页可改 ◀▶ 为音量/上一频道。"
 }
