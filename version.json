@@ -1,6 +1,6 @@
 {
-  "versionCode": 228,
+  "versionCode": 236,
   "versionName": "4.0.0",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v228/Playable-v228-20261225.apk",
-  "notes": "v228（4.0.0）正式更新\n· 修复 TV Live 页遥控器焦点锁死首行：移除 autofocus 抢焦，改一次性落焦；▼/▲ 逐行移动、进页直接 OK 全屏播放、播放页 MENU/BACK/换台实测通过\n· TV 全页面遥控器逐页实测通过；文件中心补全 TV 焦点作用域与 OK 直达\n· 修复来源 Hub 单源切换、只读设置行假 ›；NFS 彻底移除\n· 含 IPTV 秒级换台、数字键直达频道号、LivePrimeRelay v2、内核加固 v2、服务端 RSA 签名票据授权"
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v236/Playable-v236-20261225.apk",
+  "notes": "v236（4.0.0）正式更新\n· 修复平板/手机横屏播放面板 OSD 触摸失效（音轨/更多/暂停等按钮回调双重闭包未执行，全部直达功能）\n· 修复 TV Live 遥控器焦点锁死首行，方向键逐行移动、进页直接 OK 全屏播放、播放页 MENU/BACK/换台实测通过\n· TV 全页面遥控器逐页实测通过；文件中心补全 TV 焦点作用域与 OK 直达\n· 修复来源 Hub 单源切换、只读设置行假 ›；NFS 彻底移除\n· 含 IPTV 秒级换台、数字键直达频道号、LivePrimeRelay v2、内核加固 v2、服务端 RSA 签名票据授权"
 }
