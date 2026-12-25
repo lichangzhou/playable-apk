@@ -1,6 +1,6 @@
 {
-  "versionCode": 236,
+  "versionCode": 239,
   "versionName": "4.0.0",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v236/Playable-v236-20261225.apk",
-  "notes": "v236（4.0.0）正式更新\n· 修复平板/手机横屏播放面板 OSD 触摸失效（音轨/更多/暂停等按钮回调双重闭包未执行，全部直达功能）\n· 修复 TV Live 遥控器焦点锁死首行，方向键逐行移动、进页直接 OK 全屏播放、播放页 MENU/BACK/换台实测通过\n· TV 全页面遥控器逐页实测通过；文件中心补全 TV 焦点作用域与 OK 直达\n· 修复来源 Hub 单源切换、只读设置行假 ›；NFS 彻底移除\n· 含 IPTV 秒级换台、数字键直达频道号、LivePrimeRelay v2、内核加固 v2、服务端 RSA 签名票据授权"
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v239/Playable-v239-20261225.apk",
+  "notes": "v239（4.0.0）正式更新\n· 播放面板字幕页并入字幕大小/位置/颜色/预览框；倍速直达独立速度面板\n· 画面页签显式「画中画→小窗」入口，平板真机进入 PiP 实证通过\n· 修复平板/手机横屏播放面板 OSD 触摸失效（音轨/更多/暂停等按钮回调双重闭包）\n· 修复 TV Live 遥控器焦点锁死首行，方向键逐行移动、进页直接 OK 全屏播放、播放页 MENU/BACK/换台实测通过\n· TV 全页面遥控器逐页实测通过；文件中心补全 TV 焦点作用域与 OK 直达\n· 修复来源 Hub 单源切换、只读设置行假 ›；NFS 彻底移除\n· 修复 Web 设置页灰屏（Platform.isX 改 kIsWeb + defaultTargetPlatform），Web 逐键点验通过\n· 含 IPTV 秒级换台、数字键直达频道号、LivePrimeRelay v2、内核加固 v2、服务端 RSA 签名票据授权"
 }
