@@ -1,6 +1,6 @@
 {
-  "versionCode": 251,
+  "versionCode": 270,
   "versionName": "4.0.0",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v251/Playable-v251-20261225.apk",
-  "notes": "换台无黑屏：去 Flutter 黑遮罩、先备新中继再停旧流、大号频道号 OSD 覆盖内核重建窗口；TiviMate 式遥控器：OK 与 ◀▶ 弹出频道分类面板（◀▶ 分类、▲▼ 选台、OK 播放、BACK 返回），Live 设置页可改 ◀▶ 为音量/上一频道。"
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v270/Playable-v270-20261227.apk",
+  "notes": "第二批功能补齐：多用户档案+4位PIN启动锁+私密空间、动态规则智能片单与年度观影报告、Extras花絮分区、TV 5态光泽；移除色彩/音量增强虚设设置；承接 v262~v267 全部体验调整与 TV 换台黑屏根治。"
 }
