@@ -1,6 +1,6 @@
 {
-  "versionCode": 270,
+  "versionCode": 273,
   "versionName": "4.0.0",
-  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v270/Playable-v270-20261227.apk",
-  "notes": "第二批功能补齐：多用户档案+4位PIN启动锁+私密空间、动态规则智能片单与年度观影报告、Extras花絮分区、TV 5态光泽；移除色彩/音量增强虚设设置；承接 v262~v267 全部体验调整与 TV 换台黑屏根治。"
+  "apk": "https://github.com/lichangzhou/playable-apk/releases/download/v273/Playable-v273-20261227.apk",
+  "notes": "v273（4.0.0）正式更新\n· 承接 v270 第二批全部功能：多用户档案+4位PIN启动锁+私密空间、智能片单与年度观影报告、Extras花絮分区、TV 5态光泽；移除色彩/音量增强虚设设置\n· TV 端遥控器闭环补齐：OK 倍速快选改 SpeedSheet（▲▼/OK/BACK 全通 + 冰蓝焦点环）、TV 设置补「智能片单与年度报告」入口、智能片单页签/胶囊/海报全改 TvFlatRow 支持遥控器导航\n· 承接 v262~v267 体验调整与 TV 换台黑屏根治（15s 预暖 TTL + 失败重建重试）"
 }
